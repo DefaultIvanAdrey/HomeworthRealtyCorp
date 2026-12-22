@@ -672,7 +672,20 @@
     "municipality": "Quezon City",
     "amenities": [
       "24/7 Security Monitoring",
-      "Lobby/Reception"
+      "Concierge",
+      "Function Hall",
+      "Game Room",
+      "Gym",
+      "Housekeeping",
+      "Jogging Path",
+      "Kiddie Pool",
+      "Landscaped Garden",
+      "Lap Pool",
+      "Lobby/Reception",
+      "Pets Allowed",
+      "Playground",
+      "Retail Arcade",
+      "Swimming Pool"
     ],
     "remarks": "",
     "photos": [
@@ -686,7 +699,7 @@
     "availableFrom": "2026-04-05",
     "latestTransaction": "",
     "published": false,
-    "updatedAt": "2026-10-09T03:43:30.992Z",
+    "updatedAt": "2026-12-22T16:39:52.053Z",
     "pk": 260,
     "salePrice": 5000000,
     "leasePrice": 20000,
