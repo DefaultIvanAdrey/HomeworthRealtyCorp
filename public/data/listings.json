@@ -1,5 +1,45 @@
 [
   {
+    "id": "278",
+    "title": "The Vantage Rockwell Pasig [STU]",
+    "category": "Condominium",
+    "subtype": "Studio",
+    "availability": "For Record Only",
+    "condition": "Bare",
+    "negotiable": false,
+    "unit": "",
+    "street": "50 West Capitol Drive corner United Street, Barangay Kapitolyo",
+    "district": "Eastwood City",
+    "municipality": "Pasig",
+    "amenities": [
+      "24/7 Security Monitoring",
+      "Function Hall",
+      "Gym",
+      "Kiddie Pool",
+      "Lap Pool",
+      "Lobby/Reception",
+      "Playground",
+      "Retail Arcade",
+      "Swimming Pool"
+    ],
+    "remarks": "",
+    "photos": [
+      "photos/278-mxzzo9pi-0.jpg",
+      "photos/278-mxzzo9pi-1.jpg",
+      "photos/278-mxzzo9pi-2.jpg",
+      "photos/278-mxzzo9pi-3.jpg",
+      "photos/278-mxzzo9pi-4.jpg"
+    ],
+    "availableFrom": "2026-11-06",
+    "latestTransaction": "",
+    "published": false,
+    "updatedAt": "2026-12-23T10:27:34.719Z",
+    "pk": 278,
+    "leasePrice": 20000,
+    "floorArea": 30,
+    "bathrooms": 1
+  },
+  {
     "id": "280",
     "title": "Belicia Homes Townhouse Quezon City",
     "category": "House and Lot",
