@@ -58,7 +58,7 @@
     "negotiable": false,
     "unit": "",
     "street": "50 West Capitol Drive corner United Street, Barangay Kapitolyo",
-    "district": "Eastwood City",
+    "district": "The Vantage at Kapitolyo",
     "municipality": "Pasig",
     "amenities": [
       "24/7 Security Monitoring",
@@ -82,7 +82,7 @@
     "availableFrom": "2026-11-06",
     "latestTransaction": "",
     "published": false,
-    "updatedAt": "2026-12-23T10:27:34.719Z",
+    "updatedAt": "2026-12-23T10:35:00.637Z",
     "pk": 278,
     "leasePrice": 20000,
     "floorArea": 30,
